@@ -1,0 +1,11 @@
+
+2- créer page de profile (frontend) + linker avec backend et perfectionner (++++)
+
+3- créer interface admin + linker avec backend (+-)
+
+4- linker find and share a drive (+)
+
+5- générer frontend notification + messagerie (++)
+
+6- linker la page préférences (+++++)
+
